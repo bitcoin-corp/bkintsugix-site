@@ -1,0 +1,11 @@
+{
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.bkintsugix.com" }],
+      "destination": "https://bkintsugix.com/:path*",
+      "permanent": true
+    }
+  ]
+}
