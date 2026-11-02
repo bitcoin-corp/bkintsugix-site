@@ -117,3 +117,7 @@ footer.site{padding:44px 0 40px;color:var(--mute);font-size:14px}
 .fine{margin-top:28px;padding-top:18px;border-top:1px solid var(--line2);font-size:12.5px}
 
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.seam{stroke-dashoffset:0}}
+details.card summary{cursor:pointer;list-style:none;font:600 16px 'Space Grotesk',sans-serif}
+details.card summary::-webkit-details-marker{display:none}
+details.card summary::after{content:" +";color:var(--gold)}
+details.card[open] summary::after{content:" −"}
