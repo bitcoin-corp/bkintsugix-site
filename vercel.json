@@ -2,8 +2,24 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bkintsugix.com"
+        }
+      ],
+      "destination": "https://bkintsugix.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
-      "has": [{ "type": "host", "value": "www.bkintsugix.com" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bkintsugix.com"
+        }
+      ],
       "destination": "https://bkintsugix.com/:path*",
       "permanent": true
     }
