@@ -121,3 +121,6 @@ details.card summary{cursor:pointer;list-style:none;font:600 16px 'Space Grotesk
 details.card summary::-webkit-details-marker{display:none}
 details.card summary::after{content:" +";color:var(--gold)}
 details.card[open] summary::after{content:" −"}
+
+/* A connected $name can be long: keep the phone header on one line. */
+@media(max-width:520px){[data-bwx-connect] .bwxc{max-width:130px}.nav-right .pill{display:none}}
